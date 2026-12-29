@@ -162,6 +162,15 @@ article img { max-width: 100%; height: auto; }
 figure { margin-top: 16px; margin-bottom: 16px; text-align: center; }
 figcaption { font-size: 13px; color: var(--meta); margin-top: 6px; }
 
+/* picture on the right, text wraps on its left (wide screens only);
+   the right margin lines it up with the 53rem text column */
+@media (min-width: 701px) {
+  article > figure.float-right {
+    float: right;
+    margin: 4px max(0px, calc((100% - 53rem) / 2)) 12px 24px;
+  }
+}
+
 /* scripture tooltip span (John 3:3 etc.) — native browser tooltip */
 span[title] { cursor: help; }
 

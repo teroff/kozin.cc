@@ -1,5 +1,5 @@
 <header>
-    <img src={{.Site.BaseURL}}{{.Site.Params.logo}}>
+    <img src="{{ .Site.Params.logo | absURL }}">
     <h1>{{ .Title}}</h1>
     {{- partial "navigation.html" . -}}
 </header>
