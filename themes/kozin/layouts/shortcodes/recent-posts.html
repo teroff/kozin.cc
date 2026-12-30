@@ -1,0 +1,10 @@
+{{- /* Newest blog posts in the page's language. Usage: recent-posts count="5" more="More" */ -}}
+{{- $count := int (.Get "count" | default 5) -}}
+<ul>
+{{- range first $count (where site.RegularPages "Section" "blog").ByDate.Reverse }}
+  <li>{{ .Date.Format "2006-01-02" }} <a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+{{- end }}
+</ul>
+{{- with site.GetPage "/blog" }}
+<p><a href="{{ .RelPermalink }}">{{ $.Get "more" | default "More" }}</a></p>
+{{- end -}}

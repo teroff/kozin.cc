@@ -3,6 +3,7 @@ title: "Santa as Mockery of God"
 date: 2026-12-29T13:11:55-07:00
 description: "A short Bible study on how Santa Claus imitates and mocks God."
 draft: false
+image: "/images/santa-facebook.jpg"
 ---
 
 I am writing these words at the end of December 2026, when many people around the world have just celebrated Christmas (I will leave the topic of Christmas for another time). And while many people celebrated Christmas, there was one figure who had more attention drawn unto him than the one whose birthday was celebrated - Santa Claus.
@@ -130,6 +131,8 @@ The word Santa means "saint"... But "santa" is not the masculine version of the 
 Now, we have an old man who has a feminine name "Santa".
 
 You might say, "Santa is not his name but a title." OK, but there is no difference: we have an old man with a feminine title.
+
+Some will say that "Santa Claus" comes from the Dutch "Sinterklaas", which means Saint Nicholas. But then why don't we call him Saint Nicholas? The name the world settled on is "Santa", the same word used for female saints.
 
 You know what's interesting? The Bible tells us that Satan does not have any interest in females.
 

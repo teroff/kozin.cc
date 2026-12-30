@@ -14,6 +14,8 @@ Before reading any material from this website, please consider this question {{<
 ## Blog
 Recent posts from my blog
 
+{{< recent-posts count="5" more="More" >}}
+
 ## Motorcycle Adventures
 
 My motorcyle: - This part will be done later
