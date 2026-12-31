@@ -6,3 +6,24 @@
 
 - id: footerInfo
   translation: Some information here
+
+- id: navHome
+  translation: Home
+
+- id: navSalvation
+  translation: Salvation
+
+- id: navBlog
+  translation: Blog
+
+- id: navBooks
+  translation: Books
+
+- id: navMoto
+  translation: Adv Moto
+
+- id: navAbout
+  translation: About
+
+- id: navUse
+  translation: Stuff I Use

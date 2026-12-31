@@ -6,3 +6,24 @@
 
 - id: footerInfo
   translation: Дополнительная информация
+
+- id: navHome
+  translation: Домой
+
+- id: navSalvation
+  translation: Спасение
+
+- id: navBlog
+  translation: Блог
+
+- id: navBooks
+  translation: Книги
+
+- id: navMoto
+  translation: Мото Туризм
+
+- id: navAbout
+  translation: Обо Мне
+
+- id: navUse
+  translation: Чем я пользуюсь
